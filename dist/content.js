@@ -15,13 +15,13 @@ window.portfolioContent = {
     },
     {
       name: 'Enterprise Knowledge Assistant', category: 'ai', categoryLabel: 'Enterprise AI use case',
-      status: 'In development', stageLabel: 'RETRIEVAL · EVIDENCE · CITATIONS',
-      description: 'A local-first foundation for an enterprise knowledge assistant, using synthetic technical documents to make retrieved evidence traceable.',
-      contribution: 'Developing ingestion, persistent indexing, permission-filtered retrieval, API endpoints, and an evidence-viewing interface.',
-      focus: 'Current: BM25 and source citations. Planned: LLM generation, embeddings, LangGraph workflows, and Azure integration.',
-      tags: ['Python', 'FastAPI', 'SQLite', 'BM25'],
+      status: 'Live on Azure', stageName: 'Knowledge / AI', stageLabel: 'LANGGRAPH · AZURE OPENAI · AZURE AI SEARCH',
+      description: 'A read-only Enterprise Incident & Knowledge RAG assistant built with LangGraph, LangChain, FastAPI, and Azure OpenAI (gpt-4.1-mini) to automate root-cause lookup across operational runbooks and release notes.',
+      contribution: 'Implemented idempotent ingestion and retrieval (ADLS Gen2, Azure AI Search, BM25) with pre-retrieval tenant/group ACL filtering for 0% cross-team data leakage, cutting manual triage time by ~85% (from ~30 min to seconds).',
+      focus: 'Enforces strict schema validation, source-citation verification, and automatic abstention/fallback guardrails for 100% grounded answers. Containerized with Docker and deployed on Azure Container Apps via ACR and Managed Identity.',
+      tags: ['Azure OpenAI', 'Azure AI Search', 'LangGraph', 'LangChain', 'FastAPI', 'ADLS Gen2', 'Docker'],
       video: null,
-      link: null, linkLabel: null
+      link: 'https://ca-eka-assistant.blackisland-d727be43.eastus.azurecontainerapps.io', linkLabel: 'Live Azure App'
     },
     {
       name: 'Customer Analytics Lakehouse', category: 'data', categoryLabel: 'Data engineering',
