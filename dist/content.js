@@ -24,6 +24,36 @@ window.portfolioContent = {
       link: null, linkLabel: null
     },
     {
+      name: 'COSMIC — Agentic SRE & Incident Automation', category: 'ai', categoryLabel: 'Enterprise AI use case',
+      status: 'Enterprise use case', stageName: 'SRE automation', stageLabel: 'INCIDENT TRIAGE · RCA · DRI ROUTING',
+      description: 'Agentic AI-powered SRE platform automating incident triage, root-cause analysis (RCA), and intelligent DRI routing.',
+      contribution: 'Leveraged MCP, Kusto (KQL), Azure Monitor, and Geneva Metrics for automated telemetry analysis, improving AI investigation quality from 22/100 to 85/100.',
+      focus: 'Achieved 92% alignment with human DRI assessments and 100% incident investigation coverage, averaging ~12 minutes per AI investigation.',
+      tags: ['Agentic AI', 'MCP', 'Kusto (KQL)', 'Azure Monitor', 'RCA'],
+      video: null,
+      link: null, linkLabel: null
+    },
+    {
+      name: 'AI Audit Agent', category: 'ai', categoryLabel: 'Enterprise AI use case',
+      status: 'Enterprise use case', stageName: 'Document intelligence', stageLabel: 'PDF & WORD · COMPLIANCE · EXCEL',
+      description: 'Automated AI audit agent processing 100+ page PDF and Word design documents against enterprise audit mandates.',
+      contribution: 'Built a GitHub/VS Code Copilot workflow using MCP to extract and align design details with audit requirements, automating 90% of data extraction.',
+      focus: 'Increased audit completion speed by 90% and automated 85% of manual document review and Excel-based audit template population.',
+      tags: ['Agentic AI', 'MCP', 'GitHub Copilot', 'Document AI', 'Automation'],
+      video: null,
+      link: null, linkLabel: null
+    },
+    {
+      name: 'GenAI Test Automation & LLM Guardrails', category: 'ai', categoryLabel: 'Enterprise AI use case',
+      status: 'Enterprise use case', stageName: 'Guardrails & QA', stageLabel: 'CREWAI · CLAUDE · POLICY GATES',
+      description: 'Multi-agent test-case generation system paired with strict LLM safety and scope guardrails.',
+      contribution: 'Developed a CrewAI-based Java test-case generation pipeline automating 90% of test workflows with continuous Maven build validation.',
+      focus: 'Implemented Anthropic Claude guardrails backed by MongoDB and FastAPI, blocking 98% of out-of-scope prompts, jailbreaks, and sensitive data requests.',
+      tags: ['CrewAI', 'Anthropic Claude', 'FastAPI', 'MongoDB', 'LLM Guardrails'],
+      video: null,
+      link: null, linkLabel: null
+    },
+    {
       name: 'Customer Analytics Lakehouse', category: 'data', categoryLabel: 'Data engineering',
       status: 'Learning / POC', stageName: 'Lakehouse / ETL',
       stageLabel: 'DATABRICKS · DATA FACTORY · DELTA',
