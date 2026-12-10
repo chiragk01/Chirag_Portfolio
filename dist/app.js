@@ -52,7 +52,7 @@ for (const project of content.projects) {
   stage.append(text('span', project.stageLabel, 'stage-sub')); attachVideo(stage, project);
   const info = document.createElement('div');
   const meta = text('div', project.categoryLabel, 'project-meta');
-  meta.append(text('span', project.status, 'status'));
+  if (project.status) meta.append(text('span', project.status, 'status'));
   info.append(meta, text('h3', project.name), text('p', project.description, 'description'));
   for (const [heading, value] of [['My contribution', project.contribution], ['Engineering focus', project.focus]]) {
     const detail = document.createElement('p'); detail.className = 'detail';

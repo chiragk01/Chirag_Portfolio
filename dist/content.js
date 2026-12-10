@@ -76,7 +76,7 @@ window.portfolioContent = {
     },
     {
       name: 'Condux', category: 'product', categoryLabel: 'Product engineering',
-      status: 'In production', stageLabel: 'BUS TICKETING · WHITE LABEL',
+      status: null, stageLabel: 'BUS TICKETING · WHITE LABEL',
       description: 'A bus-ticketing application with conductor and admin workflows, designed to support independently branded client applications.',
       contribution: 'Built the product workflows and developed the white-label approach for client-specific branding.',
       focus: 'Conductor and admin flows, independent branding, and ongoing product maintenance.',
